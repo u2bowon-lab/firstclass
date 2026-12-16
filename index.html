@@ -32,6 +32,7 @@ img{max-width:100%}
   body{padding-bottom:76px}
   .quick-nav{bottom:84px!important;right:12px!important;width:auto!important;padding:0!important;background:none!important;box-shadow:none!important}
   .quick-nav .qn-links{display:none}
+  .snack-grid{grid-template-columns:repeat(2,1fr)!important}
   .quick-nav a[href="#top"]{margin-top:0!important;width:52px;border-radius:26px!important;flex-direction:column;gap:0!important;font-size:11px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 
   .cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#14213D;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
@@ -43,7 +44,8 @@ img{max-width:100%}
 <div style="font-family: 'Noto Sans KR', sans-serif; color: #14213D; background: #F7F6F2; line-height: 1.6; word-break: keep-all">
 
 <!-- 상단 바 -->
-<header id="top" style="background: #14213D; color: #F7F6F2">
+<a id="top" href="#winter" style="display: block; background: #E0A526; color: #14213D; text-decoration: none; text-align: center; padding: 12px 16px; font-size: 17px; font-weight: 900; letter-spacing: -0.01em">겨울방학 윈터스쿨 모집 중 <span style="display: inline-block; margin-left: 6px; background: #14213D; color: #F7F6F2; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px; vertical-align: 2px">선착순</span> <span style="font-size: 15px; font-weight: 700; text-decoration: underline">자세히 보기</span></a>
+<header style="background: #14213D; color: #F7F6F2">
 <div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 20px; letter-spacing: -0.02em">
 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2"></path><path d="M9 8h6"></path></svg>
@@ -65,20 +67,11 @@ FIRST CLASS 독서실
 <div style="flex: 1 1 460px; min-width: 0">
 <p style="margin: 0 0 16px; color: #E0A526; font-weight: 700; font-size: 15px; letter-spacing: 0.08em">관리형 프리미엄 독서실 · 강서구 내발산동</p>
 <h1 style="margin: 0; font-size: 52px; line-height: 1.25; font-weight: 900; letter-spacing: -0.03em">앉아 있는 시간 말고,<br>공부한 시간을 쌓습니다</h1>
-<p style="margin: 24px 0 0; font-size: 18px; color: #C9CEDB; max-width: 540px">혼자서는 공부 리듬이 잘 잡히지 않는다면, 4주 100시간을 함께 관리하는 <strong style="color: #F7F6F2">관리형 스파르타100</strong>으로 시작해 보세요. 내 페이스대로 공부하고 싶은 분께는 쾌적한 학습공간을 제공합니다.</p>
-<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; max-width: 560px">
-<a href="#sparta" style="flex: 1 1 240px; min-width: 0; text-decoration: none; background: #24335A; border: 2px solid #E0A526; border-radius: 12px; padding: 16px 18px; color: #F7F6F2">
-<span style="display: block; font-size: 13px; font-weight: 700; color: #E0A526">관리형</span>
-<span style="display: block; margin-top: 2px; font-size: 18px; font-weight: 900">스파르타100 회원</span>
-<span style="display: block; margin-top: 4px; font-size: 14px; color: #C9CEDB">4주 100시간 · 교시제 · 핸드폰 제출</span>
-</a>
-<a href="#price" style="flex: 1 1 240px; min-width: 0; text-decoration: none; background: #1C2A4D; border: 1px solid #5A6788; border-radius: 12px; padding: 16px 18px; color: #F7F6F2">
-<span style="display: block; font-size: 13px; font-weight: 700; color: #C9CEDB">일반</span>
-<span style="display: block; margin-top: 2px; font-size: 18px; font-weight: 900">학습회원</span>
-<span style="display: block; margin-top: 4px; font-size: 14px; color: #C9CEDB">오픈형 · 싱글형 좌석 · 스터디카페 무료</span>
-</a>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 14px; max-width: 560px; font-size: 17px; color: #C9CEDB">
+<p style="margin: 0"><span style="display: inline-block; margin-right: 8px; background: #E0A526; color: #14213D; font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 999px; vertical-align: 2px">관리형</span><strong style="color: #F7F6F2">스파르타100</strong> · 혼자서는 공부 리듬이 잘 잡히지 않는다면, 4주 100시간을 함께 관리합니다.</p>
+<p style="margin: 0"><span style="display: inline-block; margin-right: 8px; border: 1px solid #C9CEDB; color: #F7F6F2; font-size: 13px; font-weight: 700; padding: 1px 10px; border-radius: 999px; vertical-align: 2px">일반회원</span>자기주도 학습이 가능하다면, 좌석 유형을 선택해 <strong style="color: #F7F6F2">나만의 공간</strong>에서 공부합니다.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
 <a href="#contact" style="background: #E0A526; color: #14213D; text-decoration: none; font-weight: 700; padding: 14px 28px; border-radius: 8px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">방문 상담 예약</a>
 <a href="#price" style="border: 1px solid #5A6788; color: #F7F6F2; text-decoration: none; font-weight: 500; padding: 14px 28px; border-radius: 8px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">요금 보기</a>
 </div>
@@ -91,7 +84,7 @@ FIRST CLASS 독서실
 <section style="max-width: 1160px; margin: -40px auto 0; padding: 0 24px">
 <div style="background: #FFFFFF; border-radius: 16px; box-shadow: 0 8px 30px rgba(20,33,61,0.08); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0">
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">운영 시간</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">매일 08:00~01:30</p></div>
-<div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">좌석 구역</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">오픈형 · 싱글형(1인실)</p></div>
+<div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">좌석 유형</p><p style="margin: 4px 0 0; font-size: 18px; font-weight: 900">스파르타100존 · 오픈존 · 싱글존(1인실)</p></div>
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">관리형 프로그램</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">스파르타100</p></div>
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">좌석 구성</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">남·여 구역 분리</p></div>
 </div>
@@ -108,15 +101,15 @@ FIRST CLASS 독서실
 </div>
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
 <img loading="lazy" src="images/open.jpg" alt="오픈존 1인 좌석" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
-<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">오픈존</h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">날개형 칸막이로 집중력을 높이고, 다른 학습자와 자연스럽게 경쟁하며 공부합니다. 넓은 WIDE 좌석도 있습니다.</p></div>
+<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">오픈존 <span style="font-size: 14px; font-weight: 500; color: #5A6378">(4층-남 / 5층-여)</span></h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">날개형 칸막이로 집중력을 높이고, 다른 학습자와 자연스럽게 경쟁하며 공부합니다. 넓은 WIDE 좌석도 있습니다.</p></div>
 </div>
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
 <img loading="lazy" src="images/single.jpg" alt="싱글존 1인실 문이 늘어선 복도" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 60%; display: block">
-<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">싱글존</h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">자기주도 학습이 가능한 독립된 1인실 형태 공간입니다. 넓은 WIDE 좌석도 있습니다.</p></div>
+<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">싱글존 <span style="font-size: 14px; font-weight: 500; color: #5A6378">(4층-남 / 5층-여)</span></h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">자기주도 학습이 가능한 독립된 1인실 형태 공간입니다. 넓은 WIDE 좌석도 있습니다.</p></div>
 </div>
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
 <img loading="lazy" src="images/cafe.jpg" alt="스터디카페" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
-<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">스터디카페</h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">열람실 회원은 무료로 이용합니다. 음료 · 커피 · 간식 · 얼음을 무료로 제공하고, 프린터와 싱크대도 있습니다.</p></div>
+<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">스터디카페 <span style="font-size: 14px; font-weight: 500; color: #5A6378">(4층)</span></h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">열람실 회원은 무료로 이용합니다. 음료 · 커피 · 간식 · 얼음을 무료로 제공하고, 프린터와 싱크대도 있습니다.</p></div>
 </div>
 </div>
 <div style="margin-top: 24px; background: #FFFFFF; border-radius: 14px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px 40px">
@@ -130,11 +123,11 @@ FIRST CLASS 독서실
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><rect x="4" y="10" width="16" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
-<div><p style="margin: 0; font-weight: 700; font-size: 15px">출입 관리</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">지문 출입 시스템 · CCTV<br>외부인 출입 불가</p></div>
+<div><p style="margin: 0; font-weight: 700; font-size: 15px">안전 관리</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">안전사고 예방을 위한<br>CCTV 운영</p></div>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12.5a10 10 0 0 1 14 0"></path><path d="M8.5 15.5a5 5 0 0 1 7 0"></path><circle cx="12" cy="19" r="1"></circle></svg>
-<div><p style="margin: 0; font-weight: 700; font-size: 15px">학습 환경</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">공기청정기 · 공조시스템</p></div>
+<div><p style="margin: 0; font-weight: 700; font-size: 15px">학습 환경</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">공기청정기 · 공조시스템<br>PAD · 노트북 사용 가능<br>(노트북 소음 시 스터디카페 이용)</p></div>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>
@@ -146,7 +139,11 @@ FIRST CLASS 독서실
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M11 18h2"></path></svg>
-<div><p style="margin: 0; font-weight: 700; font-size: 15px">학습 물품 대여</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">인강용 PAD · 거치대 · 헤드셋<br>무선마우스 · 충전기 등<br>PAD · 노트북 열람실 사용 가능<br>(노트북 소음 시 스터디카페 이용)</p></div>
+<div><p style="margin: 0; font-weight: 700; font-size: 15px">학습 물품 대여</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">충전기 · 거치대 · 담요 등</p></div>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"></path><path d="M16 10h2a2 2 0 0 1 0 4h-2"></path><path d="M9 3v3M12 3v3"></path></svg>
+<div><p style="margin: 0; font-weight: 700; font-size: 15px">에너지 충전</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">커피 · 차 · 간식 제공<br>(스터디카페에서 이용 가능)</p></div>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M4 20h16M6 20V10l6-5 6 5v10"></path></svg>
@@ -157,16 +154,19 @@ FIRST CLASS 독서실
 
 <!-- 스파르타100 -->
 <section id="sparta" style="max-width: 1160px; margin: 0 auto; padding: 112px 24px 0">
-<p style="margin: 0; color: #8A5A00; font-weight: 700; font-size: 15px">스파르타100 프로그램 안내</p>
-<h2 style="margin: 8px 0 0; font-size: 36px; font-weight: 900; letter-spacing: -0.02em">자기주도학습 습관을 만드는<br>가장 효과적인 방법</h2>
-<p style="margin: 16px 0 0; font-size: 17px; color: #3A4458; max-width: 760px">퍼스트클래스 독서실은 학생들이 스스로 공부에 몰입하고 규칙적인 학습 습관을 기를 수 있도록 ‘스파르타100’ 프로그램을 운영하고 있습니다. 스파르타100 회원은 수시 모집합니다.</p>
-<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 24px">
-<div style="flex: 1 1 440px; min-width: 0; background: #14213D; color: #F7F6F2; border-radius: 16px; padding: 32px">
-<p style="margin: 0; font-size: 17px; font-weight: 700; color: #E0A526">스파르타100이란?</p>
-<p style="margin: 12px 0 0; font-size: 36px; font-weight: 900; line-height: 1.25">4주 동안 총 <span style="color: #E0A526">100시간</span><br>학습을 목표로</p>
-<p style="margin: 16px 0 0; font-size: 16px; color: #DDE1EA">집중력 있는 자기주도학습 습관을 만들도록 설계된 관리형 프로그램입니다. 학생 한 명 한 명의 학습 패턴과 생활 습관에 맞춰 세심하게 관리하고, 학부모님께서 안심하실 수 있도록 투명하고 성실하게 운영합니다.</p>
+<div style="background: #FFFFFF; border: 2px solid #14213D; border-radius: 24px; overflow: hidden">
+<div style="background: #14213D; color: #F7F6F2; padding: 32px 36px">
+<p style="margin: 0; color: #E0A526; font-weight: 700; font-size: 15px">스파르타100 프로그램 안내</p>
+<h2 style="margin: 8px 0 0; font-size: 34px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3">자기주도학습 습관을 만드는<br>가장 효과적인 방법</h2>
+<p style="margin: 14px 0 0; font-size: 16px; color: #DDE1EA; max-width: 760px">퍼스트클래스 독서실은 학생들이 스스로 공부에 몰입하고 규칙적인 학습 습관을 기를 수 있도록 ‘스파르타100’ 프로그램을 운영합니다. 스파르타100 회원은 수시 모집합니다.</p>
 </div>
-<div style="flex: 1 1 360px; min-width: 0; background: #FFFFFF; border-radius: 16px; padding: 32px">
+<div style="padding: 32px 36px; display: flex; flex-wrap: wrap; gap: 32px">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0; font-size: 17px; font-weight: 700; color: #8A5A00">스파르타100이란?</p>
+<p style="margin: 10px 0 0; font-size: 32px; font-weight: 900; line-height: 1.25">4주 동안 총 <span style="color: #B07800">100시간</span><br>학습을 목표로</p>
+<p style="margin: 14px 0 0; font-size: 16px; color: #3A4458">집중력 있는 자기주도학습 습관을 만들도록 설계된 관리형 프로그램입니다. 학생 한 명 한 명의 학습 패턴과 생활 습관에 맞춰 세심하게 관리하고, 학부모님께서 안심하실 수 있도록 투명하고 성실하게 운영합니다.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0">
 <p style="margin: 0; font-size: 17px; font-weight: 700">이런 분께 잘 맞아요</p>
 <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px">
 <div style="border-left: 0; padding: 16px 18px; background: #F7F6F2; border-radius: 12px">
@@ -188,50 +188,8 @@ FIRST CLASS 독서실
 </div>
 </div>
 
-<h3 style="margin: 56px 0 0; font-size: 24px; font-weight: 900">핵심 관리 포인트</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 20px">
-<div style="background: #FFFFFF; border-radius: 14px; padding: 28px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 1</p>
-<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">핸드폰 제출 후 학습 집중</h4>
-<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">학습 전 반드시 인포에 휴대폰을 제출해 스마트폰으로 인한 산만함을 줄입니다. 이 작은 습관 하나가 몰입의 큰 차이를 만듭니다.</p>
-</div>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 28px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 2</p>
-<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">선택한 교시 필수 입실</h4>
-<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">하루 10교시 중 직접 선택한 교시에는 반드시 입실해 공부합니다. 입실하지 않으면 즉시 회원 본인과 학부모님께 연락해 입실을 독려합니다.</p>
-</div>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 28px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 3</p>
-<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">매 교시 수면 · 면학 분위기 관리</h4>
-<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">입실 후에는 매 교시 수면 관리와 면학 분위기 관리를 집중적으로 받습니다.</p>
-</div>
-<div style="background: #FFFFFF; border-radius: 14px; padding: 28px">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 4</p>
-<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">주 1회 특별 간식</h4>
-<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">열심히 공부하는 학생들을 위해 신선한 과일이나 인기 만점 닭강정 같은 간식을 준비합니다. 작은 보상이 큰 동기가 됩니다.</p>
-</div>
-</div>
-
-<h3 style="margin: 56px 0 0; font-size: 24px; font-weight: 900">교시제 운영 스케줄</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 20px">
-<div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
-<p style="margin: 0; font-size: 14px; color: #5A6378">운영 시간</p>
-<p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">08:50 ~ 00:50</p>
-<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">하루 총 10교시</p>
-</div>
-<div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
-<p style="margin: 0; font-size: 14px; color: #5A6378">교시당 학습 시간</p>
-<p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">90분 또는 70분</p>
-<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">수능 · 자격증 · 공무원 시험 시간과 비슷하게 맞춰 학습 패턴과 습관을 잡습니다.</p>
-</div>
-<div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
-<p style="margin: 0; font-size: 14px; color: #5A6378">교시 선택</p>
-<p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">매니저와 상담</p>
-<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">학원 시간대를 고려해 가능한 교시를 고릅니다. 단, 4주 100시간은 넘어야 해요.</p>
-</div>
-</div>
-
-<div style="margin-top: 56px; background: #EDEBE3; border-radius: 20px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<div style="padding: 0 36px 36px">
+<div style="margin-top: 8px; background: #EDEBE3; border-radius: 20px; padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
 <h3 style="margin: 0; flex: 0 1 280px; font-size: 28px; font-weight: 900; line-height: 1.3">왜<br>스파르타100인가?</h3>
 <div style="flex: 1 1 420px; min-width: 0; font-size: 16px; color: #3A4458">
 <p style="margin: 0; font-size: 19px; font-weight: 700; color: #14213D">공부 습관은 하루아침에 만들어지지 않습니다.</p>
@@ -239,12 +197,110 @@ FIRST CLASS 독서실
 </div>
 </div>
 
+<h3 style="margin: 40px 0 0; font-size: 24px; font-weight: 900">핵심 관리 포인트</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 20px">
+<div style="background: #F7F6F2; border-radius: 14px; padding: 28px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 1</p>
+<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">선택한 교시 필수 입실로<br>4주 100시간 학습 유도</h4>
+<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">하루 9교시 중 직접 선택한 교시에는 반드시 입실해, 4주 동안 100시간 이상 공부하도록 이끕니다. 입실하지 않으면 즉시 회원 본인과 학부모님께 연락해 입실을 독려합니다.</p>
+</div>
+<div style="background: #F7F6F2; border-radius: 14px; padding: 28px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 2</p>
+<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">핸드폰 제출 후 학습 집중</h4>
+<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">학습 전 반드시 인포에 휴대폰을 제출해 스마트폰으로 인한 산만함을 줄입니다. 이 작은 습관 하나가 몰입의 큰 차이를 만듭니다.</p>
+</div>
+<div style="background: #F7F6F2; border-radius: 14px; padding: 28px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 3</p>
+<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">매 교시 수면 · 면학 분위기 관리</h4>
+<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">입실 후에는 매 교시 수면 관리와 면학 분위기 관리를 집중적으로 받습니다.</p>
+</div>
+<div style="background: #F7F6F2; border-radius: 14px; padding: 28px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">POINT 4</p>
+<h4 style="margin: 8px 0 0; font-size: 19px; font-weight: 700">주 1회 특별 간식</h4>
+<p style="margin: 10px 0 0; font-size: 15px; color: #5A6378">열심히 공부하는 학생들을 위해 신선한 과일이나 인기 만점 닭강정 같은 간식을 준비합니다. 작은 보상이 큰 동기가 됩니다.</p>
+</div>
+</div>
+
+<div id="snack" style="margin-top: 32px; background: #F7F6F2; border-radius: 20px; padding: 28px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between">
+<h3 style="margin: 0; font-size: 22px; font-weight: 900">최근 특별 간식</h3>
+<p style="margin: 0; font-size: 14px; color: #5A6378">주 1회, 열심히 공부한 스파르타100 회원에게</p>
+</div>
+<div class="snack-grid" id="snack-grid" style="margin-top: 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px"></div>
+<script>
+(function(){
+  var sec=document.getElementById('snack'), grid=document.getElementById('snack-grid');
+  fetch('https://api.github.com/repos/u2bowon-lab/firstclass/contents/snacks')
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(list){
+      var imgs=(Array.isArray(list)?list:[]).filter(function(f){ return /\.(jpe?g|png|webp)$/i.test(f.name); }).map(function(f){
+        var m=f.name.match(/^(?:(\d{4})-(\d{2})-(\d{2})[_-]?)?(.*)\.[a-z]+$/i)||[];
+        var menu=(m[4]||'').replace(/_/g,' · ').trim(); if(/^\d*$/.test(menu)) menu='';
+        var date=m[1]?(parseInt(m[2],10)+'월 '+parseInt(m[3],10)+'일'):'';
+        return {name:f.name, key:m[1]?m[1]+m[2]+m[3]:'', label:[date,menu].filter(Boolean).join(' · ')};
+      }).sort(function(a,b){ return a.key===b.key ? a.name.localeCompare(b.name,'ko') : (b.key>a.key?1:-1); }).slice(0,8);
+      if(!imgs.length){ sec.style.display='none'; return; }
+      imgs.forEach(function(f){
+        var label=f.label;
+        var fig=document.createElement('figure'); fig.style.margin='0';
+        var img=document.createElement('img'); img.src='snacks/'+encodeURIComponent(f.name); img.alt=label||'특별 간식'; img.loading='lazy';
+        img.style.cssText='width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block;background:#E4E2DA';
+        fig.appendChild(img);
+        if(label){ var cap=document.createElement('figcaption'); cap.textContent=label; cap.style.cssText='margin-top:6px;font-size:13px;color:#5A6378'; fig.appendChild(cap); }
+        grid.appendChild(fig);
+      });
+    })
+    .catch(function(){ sec.style.display='none'; });
+})();
+</script>
+</div>
+
+</div>
+</div>
+
+<h2 id="sparta-guide" style="margin: 72px 0 0; font-size: 32px; font-weight: 900; letter-spacing: -0.02em">스파르타100 이용 안내</h2>
+<p style="margin: 8px 0 0; font-size: 16px; color: #5A6378">교시 시간표, 이용 규정, 모집 방법, 운영 시기를 한 곳에 모았습니다.</p>
+<div style="margin-top: 20px; background: #EFEDE6; border-radius: 24px; padding: 8px 36px 36px">
+<h3 style="margin: 28px 0 0; font-size: 24px; font-weight: 900">교시제 운영 스케줄</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 20px">
+<div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
+<p style="margin: 0; font-size: 14px; color: #5A6378">운영 시간</p>
+<p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">08:50 ~ 00:50</p>
+<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">하루 총 9교시 (점심 · 저녁 시간 별도)</p>
+</div>
+<div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
+<p style="margin: 0; font-size: 14px; color: #5A6378">교시당 학습 시간</p>
+<p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">60 ~ 100분</p>
+<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">수능 · 자격증 · 공무원 시험 시간과 비슷하게 맞춰 학습 패턴과 습관을 잡습니다.</p>
+</div>
+</div>
+<div style="margin-top: 20px; background: #FFFFFF; border-radius: 16px; overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 16px; min-width: 320px">
+<caption style="caption-side: top; text-align: left; padding: 20px 24px 8px; font-size: 18px; font-weight: 900; color: #14213D">스파르타100 교시 시간표</caption>
+<thead><tr style="background: #14213D; color: #F7F6F2"><th scope="col" style="padding: 12px 8px; text-align: center; font-size: 14px; font-weight: 700">교시</th><th scope="col" style="padding: 12px 8px; text-align: center; font-size: 14px; font-weight: 700">시작</th><th scope="col" style="padding: 12px 8px; text-align: center; font-size: 14px; font-weight: 700">종료</th><th scope="col" style="padding: 12px 8px; text-align: center; font-size: 14px; font-weight: 700">시간</th></tr></thead>
+<tbody>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">1교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">08:50</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">10:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">80분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">2교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">10:20</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">11:50</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">90분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">3교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">12:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">13:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">60분</td></tr>
+<tr style="background: #F1ECE0; color: #5A6378"><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">점심</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">13:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">15:00</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">110분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">4교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">15:00</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">16:40</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">100분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">5교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">17:00</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">18:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">70분</td></tr>
+<tr style="background: #F1ECE0; color: #5A6378"><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">저녁</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">18:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">19:20</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center">70분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">6교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">19:20</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">20:40</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">80분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">7교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">21:00</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">22:10</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">70분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">8교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">22:30</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">23:40</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">70분</td></tr>
+<tr><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 900; color: #14213D">9교시</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">23:50</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; font-weight: 700">00:50</td><td style="padding: 12px 8px; border-top: 1px solid #ECEAE2; text-align: center; color: #5A6378">60분</td></tr>
+</tbody>
+</table>
+</div>
+
+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-top: 56px">
 <div>
 <h3 style="margin: 0; font-size: 24px; font-weight: 900">이용 규정</h3>
 <div style="margin-top: 16px; background: #FFFFFF; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; font-size: 16px">
 <div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>입실 시 핸드폰 필수 반납</span></div>
-<div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>PAD · 노트북은 열람실에서 사용 가능 (타이핑 등 노트북 소음이 생기면 스터디카페에서 이용)</span></div>
+<div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>PAD · 노트북은 인강 외 사용 금지</span></div>
 <div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>교시 사이 공백 시간은 자유롭게 휴식 또는 준비 시간으로 활용</span></div>
 </div>
 <h3 style="margin: 32px 0 0; font-size: 24px; font-weight: 900">모집 안내</h3>
@@ -283,12 +339,13 @@ FIRST CLASS 독서실
 <a href="#winter" style="display: inline-block; margin-top: 12px; color: #E0A526; font-weight: 700; font-size: 15px">윈터스쿨 안내 보기</a>
 </div>
 <div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px; background: #FFFFFF">
-<p style="margin: 0; font-size: 14px; font-weight: 700; color: #5A6378">여름방학 · [기간 입력]</p>
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #5A6378">여름방학 · 기간 추후 안내</p>
 <p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">섬머스쿨</p>
 <p style="margin: 8px 0 0; font-size: 15px; color: #3A4458">여름방학에도 같은 방식으로 운영합니다. 학생 방학 요금 적용.</p>
 </div>
 </div>
 <p style="margin: 40px 0 0; font-size: 16px; color: #3A4458">스파르타100 프로그램에 대해 더 궁금하신 점은 언제든지 <a href="#contact" style="color: #14213D; font-weight: 700">퍼스트클래스 독서실로 문의</a>해 주세요.</p>
+</div>
 </section>
 
 <!-- 윈터스쿨 -->
@@ -325,65 +382,78 @@ FIRST CLASS 독서실
 <a href="#price-student" style="background: #14213D; color: #F7F6F2; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">학생 요금 보기</a>
 <a href="#price-adult" style="background: #14213D; color: #F7F6F2; text-decoration: none; font-weight: 700; padding: 12px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">성인 요금 보기 (재수생·자퇴생 포함)</a>
 </div>
-<div id="price-student" style="margin-top: 40px; background: #E9EDF6; border-radius: 20px; padding: 32px">
+<div id="price-student" style="margin-top: 32px; background: #E9EDF6; border-radius: 20px; padding: 32px">
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline">
 <p style="margin: 0; background: #14213D; color: #F7F6F2; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 999px">학생</p>
 <h3 style="margin: 0; font-size: 24px; font-weight: 900">학생 요금</h3>
 </div>
 <p style="margin: 8px 0 0; font-size: 15px; color: #3A4458">학교에 재학 중인 학생</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 20px">
-<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 20px">
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
 <p style="margin: 0; font-size: 19px; font-weight: 700">관리형 스파르타100</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">학기 · 방학 요금이 다릅니다</p>
-<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto auto; column-gap: 28px; font-size: 16px">
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto auto; column-gap: 20px; font-size: 16px">
 <span style="padding: 10px 0; border-bottom: 1px solid #ECEAE2; color: #5A6378; font-size: 14px">기간</span><span style="padding: 10px 0; border-bottom: 1px solid #ECEAE2; color: #5A6378; font-size: 14px; text-align: right">학기</span><span style="padding: 10px 0; border-bottom: 1px solid #ECEAE2; color: #5A6378; font-size: 14px; text-align: right">방학</span>
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">249,000원</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">339,000원</span>
 <span style="padding: 12px 0">8주</span><span style="padding: 12px 0; text-align: right; font-weight: 700">488,000원</span><span style="padding: 12px 0; text-align: right; font-weight: 700">658,000원</span>
 </div>
 </div>
-<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 32px">
-<p style="margin: 0; font-size: 19px; font-weight: 700">퍼스트클래스 고정석</p>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
+<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원 · 고정석</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">4주 학생할인 · 8·12주 학생할인 및 쿠폰 적용</p>
-<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 28px; font-size: 16px">
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">169,000원</span>
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">8주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">308,000원</span>
 <span style="padding: 12px 0;">12주</span><span style="padding: 12px 0; text-align: right; font-weight: 700">417,000원</span>
 </div>
 </div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
+<p style="margin: 0; font-size: 19px; font-weight: 700">1일 · 2주 이용</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">짧게 이용할 때</p>
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 종일</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">12,000원</span>
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 15:00 이후</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">10,000원</span>
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 20:00 이후</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">7,000원</span>
+<span style="padding: 12px 0;">2주 <span style="font-size: 13px; color: #5A6378">(좌석 유형 무관)</span></span><span style="padding: 12px 0; text-align: right; font-weight: 700">120,000원</span>
 </div>
 </div>
-<div id="price-adult" style="margin-top: 40px; background: #F1ECE0; border-radius: 20px; padding: 32px">
+</div>
+</div>
+<div id="price-adult" style="margin-top: 32px; background: #F1ECE0; border-radius: 20px; padding: 32px">
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline">
 <p style="margin: 0; background: #14213D; color: #F7F6F2; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 999px">성인</p>
 <h3 style="margin: 0; font-size: 24px; font-weight: 900">성인 요금 <span style="font-size: 17px; font-weight: 700; color: #5A6378">(재수생 · 자퇴생 포함)</span></h3>
 </div>
 <p style="margin: 8px 0 0; font-size: 15px; color: #3A4458">재수생 · 자퇴생 · 자격증 및 공무원 시험 준비생</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 20px">
-<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 20px">
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
 <p style="margin: 0; font-size: 19px; font-weight: 700">관리형 스파르타100</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">기간 구분 없이 동일</p>
-<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 28px; font-size: 16px">
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">289,000원</span>
 <span style="padding: 12px 0;">8주</span><span style="padding: 12px 0; text-align: right; font-weight: 700">568,000원</span>
 </div>
 </div>
-<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 32px">
-<p style="margin: 0; font-size: 19px; font-weight: 700">퍼스트클래스 고정석</p>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
+<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원 · 고정석</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">성인할인 및 쿠폰 적용</p>
-<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 28px; font-size: 16px">
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">179,000원</span>
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">8주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">328,000원</span>
 <span style="padding: 12px 0;">12주</span><span style="padding: 12px 0; text-align: right; font-weight: 700">447,000원</span>
 </div>
 </div>
+<div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
+<p style="margin: 0; font-size: 19px; font-weight: 700">1일 · 2주 이용</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">짧게 이용할 때</p>
+<div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 종일</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">12,000원</span>
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 15:00 이후</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">10,000원</span>
+<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">1일 20:00 이후</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">7,000원</span>
+<span style="padding: 12px 0;">2주 <span style="font-size: 13px; color: #5A6378">(좌석 유형 무관)</span></span><span style="padding: 12px 0; text-align: right; font-weight: 700">120,000원</span>
 </div>
 </div>
-<h3 id="price-etc" style="margin: 48px 0 0; font-size: 22px; font-weight: 900">기타 상품 <span style="font-size: 15px; font-weight: 500; color: #5A6378">학생 · 성인 공통</span></h3>
-<div style="margin-top: 16px; background: #FFFFFF; border-radius: 16px; padding: 16px 32px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px; max-width: 640px">
-<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2">1Day 종일 · 고정석</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">12,000원</span>
-<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2">1Day 15:00 이후 · 고정석</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">10,000원</span>
-<span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2">1Day 20:00 이후 · 고정석</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">7,000원</span>
-<span style="padding: 12px 0">2주 고정석<br><span style="font-size: 13px; color: #5A6378">좌석 유형 상관없이 동일</span></span><span style="padding: 12px 0; text-align: right; font-weight: 700">120,000원</span>
+</div>
 </div>
 <p id="price-upgrade" style="margin: 16px 0 0; font-size: 14px; color: #5A6378">좌석 업그레이드 · Single Zone(싱글존 · 1인실형) <strong style="color: #14213D">+10,000원</strong> · Wide Size <strong style="color: #14213D">+10,000원</strong></p>
 </section>
@@ -415,10 +485,9 @@ FIRST CLASS 독서실
 <nav class="quick-nav" aria-label="빠른 이동" style="position: fixed; right: 16px; bottom: 24px; z-index: 40; width: 124px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 8px 28px rgba(20,33,61,0.18); padding: 12px 12px 12px; box-sizing: border-box; text-align: center">
 <div class="qn-links">
 <p style="margin: 0 0 4px; font-size: 12px; color: #5A6378">빠른 이동</p>
+<a href="#sparta" style="color: #14213D; text-decoration: none; font-size: 14px; font-weight: 700; padding: 8px 4px; display: block; border-bottom: 1px solid #ECEAE2">스파르타100 소개</a>
 <a href="#price-student" style="color: #14213D; text-decoration: none; font-size: 14px; font-weight: 700; padding: 8px 4px; display: block; border-bottom: 1px solid #ECEAE2">학생 요금</a>
-<a href="#price-adult" style="color: #14213D; text-decoration: none; font-size: 14px; font-weight: 700; padding: 8px 4px; display: block; border-bottom: 1px solid #ECEAE2">성인 요금</a>
-<a href="#price-etc" style="color: #14213D; text-decoration: none; font-size: 14px; font-weight: 700; padding: 8px 4px; display: block; border-bottom: 1px solid #ECEAE2">기타 상품</a>
-<a href="#price-upgrade" style="color: #5A6378; text-decoration: none; font-size: 12px; padding: 6px 4px; display: block">좌석 업그레이드</a>
+<a href="#price-adult" style="color: #14213D; text-decoration: none; font-size: 14px; font-weight: 700; padding: 8px 4px; display: block">성인 요금</a>
 </div>
 <a href="#top" aria-label="맨 위로" style="margin-top: 8px; display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; background: #14213D; color: #F7F6F2; text-decoration: none; border-radius: 10px; font-size: 14px; font-weight: 700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg>TOP</a>
 </nav>
