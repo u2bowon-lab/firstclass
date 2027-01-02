@@ -40,7 +40,7 @@ img{max-width:100%}
   .school-grid{grid-template-columns:repeat(2,1fr)!important}
   .snack-grid{grid-template-columns:repeat(2,1fr)!important}
   .cafe-grid{grid-template-columns:repeat(2,1fr)!important;gap:16px 12px!important}
-  #cafe{padding:20px!important}
+  #cafe,#foodzone{padding:20px!important}
   .quick-nav a[href="#top"]{margin-top:0!important;width:52px;border-radius:26px!important;flex-direction:column;gap:0!important;font-size:11px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 
   .cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#14213D;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
@@ -192,6 +192,21 @@ FIRST CLASS 독서실
 <figure style="margin: 0"><img loading="lazy" src="images/cafe-rental.jpg" alt="충전기 · 거치대 · 담요 무료 대여" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">충전기 · 거치대 · 담요 무료 대여</figcaption></figure>
 </div>
 </div>
+<!-- 푸드존 소개 -->
+<div id="foodzone" style="margin-top: 20px; background: #FFFFFF; border-radius: 20px; padding: 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<img loading="lazy" src="images/foodzone.jpg" alt="전자레인지와 테이블이 있는 푸드존" style="flex: 1 1 420px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block">
+<div style="flex: 1 1 360px; min-width: 0">
+<p style="margin: 0; color: #8A5A00; font-weight: 700; font-size: 15px">FOOD ZONE</p>
+<h3 style="margin: 8px 0 0; font-size: 28px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.35">도시락은 푸드존에서<br>간단하게</h3>
+<p style="margin: 14px 0 0; font-size: 16px; color: #3A4458">열람실 밖에 따로 마련된 식사 공간입니다. 싸 온 도시락이나 간편식을 전자레인지에 데워 먹고, 다시 공부 자리로 돌아가세요.</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #14213D">
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>도시락 · 간편식 이용 가능, 전자레인지 비치</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>컵라면 등 냄새가 심한 음식은 이용 불가</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>남은 음식은 집으로 가져가 주세요</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>사용 후 소독 · 소등 · 문 닫기</span></li>
+</ul>
+</div>
+</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px">
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
@@ -208,10 +223,6 @@ FIRST CLASS 독서실
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>
 <div><p style="margin: 0; font-weight: 700; font-size: 15px">사물함</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">개인 사물함 제공<br>이용 요금에 포함</p></div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M6 3v18M18 3v18M6 9h12"></path></svg>
-<div><p style="margin: 0; font-weight: 700; font-size: 15px">Food Zone</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">도시락 이용 가능<br>컵라면 등 냄새·음식물이 생기는 음식은 불가</p></div>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M11 18h2"></path></svg>
