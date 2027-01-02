@@ -39,6 +39,8 @@ img{max-width:100%}
   #coupon a{width:100%;justify-content:center}
   .school-grid{grid-template-columns:repeat(2,1fr)!important}
   .snack-grid{grid-template-columns:repeat(2,1fr)!important}
+  .cafe-grid{grid-template-columns:repeat(2,1fr)!important;gap:16px 12px!important}
+  #cafe{padding:20px!important}
   .quick-nav a[href="#top"]{margin-top:0!important;width:52px;border-radius:26px!important;flex-direction:column;gap:0!important;font-size:11px!important;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 
   .cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#14213D;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
@@ -78,11 +80,32 @@ FIRST CLASS 독서실
 <section style="background: #14213D; color: #F7F6F2">
 <div style="max-width: 1160px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 1 1 460px; min-width: 0">
-<p style="margin: 0 0 16px; color: #E0A526; font-weight: 700; font-size: 15px; letter-spacing: 0.08em">관리형 프리미엄 독서실 · 강서구 내발산동</p>
+<p style="margin: 0 0 16px; color: #E0A526; font-weight: 700; font-size: 15px; letter-spacing: 0.08em">관리형도, 자유이용도 가능한 독서실 · 강서구 내발산동</p>
 <h1 style="margin: 0; font-size: 52px; line-height: 1.25; font-weight: 900; letter-spacing: -0.03em">앉아 있는 시간 말고,<br>공부한 시간을 쌓습니다</h1>
-<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 14px; max-width: 560px; font-size: 17px; color: #C9CEDB">
-<p style="margin: 0"><span style="display: inline-block; margin-right: 8px; background: #E0A526; color: #14213D; font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 999px; vertical-align: 2px">관리형</span><strong style="color: #F7F6F2">스파르타100</strong> · 혼자서는 공부 리듬이 잘 잡히지 않는다면, 4주 100시간을 함께 관리합니다.</p>
-<p style="margin: 0"><span style="display: inline-block; margin-right: 8px; border: 1px solid #C9CEDB; color: #F7F6F2; font-size: 13px; font-weight: 700; padding: 1px 10px; border-radius: 999px; vertical-align: 2px">일반회원</span>자기주도 학습이 가능하다면, 좌석 유형을 선택해 <strong style="color: #F7F6F2">나만의 공간</strong>에서 공부합니다.<br><a href="#coupon" style="display: inline-block; margin-top: 8px; color: #F7F6F2; text-decoration: none; font-size: 14px; font-weight: 700"><span style="background: #03873D; color: #FFFFFF; font-size: 13px; padding: 2px 10px; border-radius: 999px; margin-right: 6px">N 네이버</span>최대 3만원 할인쿠폰 제공</a></p>
+<p style="margin: 28px 0 12px; font-size: 16px; font-weight: 700; color: #F7F6F2">원하는 방식으로 선택하세요</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; max-width: 600px">
+<a href="#sparta" style="display: block; text-decoration: none; background: #1E2C4D; border: 2px solid #E0A526; border-radius: 14px; padding: 20px 22px; color: #F7F6F2">
+<span style="display: inline-block; background: #E0A526; color: #14213D; font-size: 13px; font-weight: 900; padding: 2px 10px; border-radius: 999px">관리형회원(스파르타100회원)</span>
+<p style="margin: 10px 0 0; font-size: 19px; font-weight: 900; line-height: 1.4">자기주도 학습시간 확보<br>습관 관리</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #C9CEDB">혼자서는 리듬이 잘 안 잡힌다면</p>
+<ul style="margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #DDE1EA">
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #E0A526; font-weight: 900">✓</span><span>선택한 교시 필수 입실</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #E0A526; font-weight: 900">✓</span><span>입실 시 휴대폰 제출</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #E0A526; font-weight: 900">✓</span><span>4주 100시간 학습 관리</span></li>
+</ul>
+<p style="margin: 14px 0 0; font-size: 14px; font-weight: 700; color: #E0A526">스파르타100 보기 →</p>
+</a>
+<a href="#price" style="display: block; text-decoration: none; background: #FFFFFF; border: 2px solid #FFFFFF; border-radius: 14px; padding: 20px 22px; color: #14213D">
+<span style="display: inline-block; background: #14213D; color: #FFFFFF; font-size: 13px; font-weight: 900; padding: 2px 10px; border-radius: 999px">일반회원(자유이용)</span>
+<p style="margin: 10px 0 0; font-size: 19px; font-weight: 900; line-height: 1.4">원하는 시간 자유롭게<br>나만의 고정석에서 학습하기</p>
+<p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">내 일정대로 편하게 공부하고 싶다면</p>
+<ul style="margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #3A4458">
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #03873D; font-weight: 900">✓</span><span>정해진 교시 없이 원하는 시간에</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #03873D; font-weight: 900">✓</span><span>운영시간 08:00~01:30 자유 입·퇴실</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #03873D; font-weight: 900">✓</span><span>오픈존 · 싱글존(1인실) 고정석 선택</span></li>
+</ul>
+<p style="margin: 14px 0 0; font-size: 13px; font-weight: 700; color: #03873D">N 네이버 최대 3만원 할인 · 요금 보기 →</p>
+</a>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
 <a href="tel:0269512277" style="flex: 1 1 100%; max-width: 480px; background: #E0A526; color: #14213D; text-decoration: none; font-size: 20px; font-weight: 900; padding: 18px 28px; border-radius: 12px; min-height: 64px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px">방문 상담 예약 <span style="font-size: 14px; font-weight: 700">(바로 전화 걸기)</span></a>
@@ -97,7 +120,7 @@ FIRST CLASS 독서실
 <div style="background: #FFFFFF; border-radius: 16px; box-shadow: 0 8px 30px rgba(20,33,61,0.08); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0">
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">운영 시간</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">매일 08:00~01:30</p></div>
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">좌석 유형</p><p style="margin: 4px 0 0; font-size: 18px; font-weight: 900">스파르타100존 · 오픈존 · 싱글존(1인실)</p></div>
-<div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">관리형 프로그램</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">스파르타100</p></div>
+<div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">회원 유형</p><p style="margin: 4px 0 0; font-size: 18px; font-weight: 900">관리형(스파르타100) · 일반(자유이용)</p></div>
 <div style="padding: 28px 32px"><p style="margin: 0; font-size: 14px; color: #5A6378">좌석 구성</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 900">남·여 구역 분리</p></div>
 </div>
 </section>
@@ -118,7 +141,6 @@ FIRST CLASS 독서실
 <div style="background: #FFFFFF; color: #14213D; border: 1px solid #DEDBD0; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 700">덕원여고</div>
 <div style="background: #FFFFFF; color: #14213D; border: 1px solid #DEDBD0; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 700">덕원예고</div>
 <div style="background: #FFFFFF; color: #14213D; border: 1px solid #DEDBD0; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 700">마포고</div>
-<div style="background: #FFFFFF; color: #14213D; border: 1px solid #DEDBD0; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 700">동양고</div>
 </div>
 </div>
 </section>
@@ -142,12 +164,33 @@ FIRST CLASS 독서실
 </div>
 <div style="background: #FFFFFF; border-radius: 14px; overflow: hidden">
 <img loading="lazy" src="images/cafe.jpg" alt="스터디카페" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
-<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">스터디카페 <span style="font-size: 14px; font-weight: 500; color: #5A6378">(4층)</span></h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">열람실 회원은 무료로 이용합니다. 음료 · 커피 · 간식 · 얼음을 무료로 제공하고, 프린터와 싱크대도 있습니다.</p></div>
+<div style="padding: 24px"><h3 style="margin: 0; font-size: 19px; font-weight: 700">스터디카페 <span style="font-size: 14px; font-weight: 500; color: #5A6378">(4층)</span></h3><p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">열람실 회원은 무료로 이용합니다. 커피 · 차 · 간식 · 얼음을 무료로 제공하고, 프린터와 싱크대도 있습니다.</p></div>
 </div>
 </div>
-<div style="margin-top: 24px; background: #FFFFFF; border-radius: 14px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px 40px">
-<div style="flex: 1 1 320px; min-width: 0"><p style="margin: 0; font-size: 17px; font-weight: 700">5층은 여성 전용 공간입니다</p><p style="margin: 6px 0 0; font-size: 15px; color: #5A6378">5층 열람실 전체를 여성 회원 공간으로 운영하고, 남녀 화장실도 분리되어 있습니다(5층 여성 화장실).</p></div>
-<div style="flex: 1 1 320px; min-width: 0"><p style="margin: 0; font-size: 17px; font-weight: 700">학부모님 방문 안내</p><p style="margin: 6px 0 0; font-size: 15px; color: #5A6378">4층 INFORMATION에 오셔서 자녀 이름을 말씀해 주시면 호출해 드립니다.</p></div>
+<!-- 스터디카페 소개 -->
+<div id="cafe" style="margin-top: 32px; background: #FFFFFF; border-radius: 20px; padding: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<img loading="lazy" src="images/cafe-room.jpg" alt="창가 바 테이블이 있는 스터디카페" style="flex: 1 1 460px; min-width: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block">
+<div style="flex: 1 1 360px; min-width: 0">
+<p style="margin: 0; color: #8A5A00; font-weight: 700; font-size: 15px">STUDY CAFE · 4층</p>
+<h3 style="margin: 8px 0 0; font-size: 28px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.35">쉬는 시간도, 인강 시간도<br>카페에서 편하게</h3>
+<p style="margin: 14px 0 0; font-size: 16px; color: #3A4458">창가 바 테이블과 1인 책상, 스탠딩 책상이 있는 스터디카페입니다. 노트북 · 인강 학습이나 잠깐 쉬어 갈 때 이용하세요. 열람실 회원은 무료로 이용합니다.</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #14213D">
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>원두 커피 · 차 · 간식 · 얼음 무료</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>충전기 · 거치대 · 담요 무료 대여 (당일 반납)</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>프린터 · 음료 냉장고 이용 가능 (유료)</span></li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #B07800; font-weight: 900">✓</span><span>카페도 열람실처럼 조용히 공부하는 공간이에요</span></li>
+</ul>
+</div>
+</div>
+<div class="cafe-grid" style="margin-top: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 16px">
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-desk.jpg" alt="조용한 1인 책상" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">조용한 1인 책상</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-standing.jpg" alt="높이 조절 스탠딩 책상" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">높이 조절 스탠딩 책상</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-coffee.jpg" alt="원두 커피 머신 (무료)" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">원두 커피 머신 (무료)</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-ice.jpg" alt="얼음 · 냉온수 정수기 (무료)" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">얼음 · 냉온수 정수기 (무료)</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-tea.jpg" alt="차 · 간식 바 (무료)" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">차 · 간식 바 (무료)</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="images/cafe-rental.jpg" alt="충전기 · 거치대 · 담요 무료 대여" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block"><figcaption style="margin-top: 8px; font-size: 14px; font-weight: 600; color: #3A4458">충전기 · 거치대 · 담요 무료 대여</figcaption></figure>
+</div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px">
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
@@ -176,7 +219,7 @@ FIRST CLASS 독서실
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"></path><path d="M16 10h2a2 2 0 0 1 0 4h-2"></path><path d="M9 3v3M12 3v3"></path></svg>
-<div><p style="margin: 0; font-weight: 700; font-size: 15px">에너지 충전</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">커피 · 차 · 간식 제공<br>(스터디카페에서 이용 가능)</p></div>
+<div><p style="margin: 0; font-weight: 700; font-size: 15px">간식 무료제공</p><p style="margin: 2px 0 0; font-size: 14px; color: #5A6378">커피 · 차 · 간식 제공<br>(스터디카페에서 이용 가능)</p></div>
 </div>
 <div style="display: flex; gap: 12px; align-items: flex-start; padding: 20px; border: 1px solid #DEDBD0; border-radius: 12px">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14213D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M4 20h16M6 20V10l6-5 6 5v10"></path></svg>
@@ -189,6 +232,7 @@ FIRST CLASS 독서실
 <section id="sparta" style="max-width: 1160px; margin: 0 auto; padding: 112px 24px 0">
 <div style="background: #FFFFFF; border: 2px solid #14213D; border-radius: 24px; overflow: hidden">
 <div style="background: #14213D; color: #F7F6F2; padding: 32px 36px">
+<p style="margin: 0 0 24px; padding: 0 0 20px; border-bottom: 1px solid #34405C; font-size: 20px; font-weight: 700; line-height: 1.55; color: #F7F6F2">공부를 오래 하는 게 중요한 게 아닙니다.<br><span style="color: #E0A526">얼마나 집중하고 꾸준히 실천하느냐</span>가 실력을 만듭니다.</p>
 <p style="margin: 0; color: #E0A526; font-weight: 700; font-size: 15px">스파르타100 프로그램 안내</p>
 <h2 style="margin: 8px 0 0; font-size: 34px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3">자기주도학습 습관을 만드는<br>가장 효과적인 방법</h2>
 <p style="margin: 14px 0 0; font-size: 16px; color: #DDE1EA; max-width: 760px">퍼스트클래스 독서실은 학생들이 스스로 공부에 몰입하고 규칙적인 학습 습관을 기를 수 있도록 ‘스파르타100’ 프로그램을 운영합니다. 스파르타100 회원은 수시 모집합니다.</p>
@@ -198,6 +242,7 @@ FIRST CLASS 독서실
 <p style="margin: 0; font-size: 17px; font-weight: 700; color: #8A5A00">스파르타100이란?</p>
 <p style="margin: 10px 0 0; font-size: 32px; font-weight: 900; line-height: 1.25">4주 동안 총 <span style="color: #B07800">100시간</span><br>학습을 목표로</p>
 <p style="margin: 14px 0 0; font-size: 16px; color: #3A4458">집중력 있는 자기주도학습 습관을 만들도록 설계된 관리형 프로그램입니다. 학생 한 명 한 명의 학습 패턴과 생활 습관에 맞춰 세심하게 관리하고, 학부모님께서 안심하실 수 있도록 투명하고 성실하게 운영합니다.</p>
+<p style="margin: 12px 0 0; font-size: 16px; font-weight: 700; color: #14213D; background: #F7F6F2; border-radius: 10px; padding: 12px 16px">자율성은 주되, 약속한 시간은 반드시 지키는 구조. 그 안에서 시간관리 능력과 집중력이 자연스럽게 길러집니다.</p>
 </div>
 <div style="flex: 1 1 360px; min-width: 0">
 <p style="margin: 0; font-size: 17px; font-weight: 700">이런 분께 잘 맞아요</p>
@@ -216,6 +261,11 @@ FIRST CLASS 독서실
 <p style="margin: 0; font-size: 13px; font-weight: 700; color: #8A5A00">학부모</p>
 <p style="margin: 4px 0 0; font-size: 16px; font-weight: 600; color: #14213D">“아이가 규칙적으로 공부하고 있는지 궁금해요”</p>
 <p style="margin: 6px 0 0; font-size: 14px; color: #5A6378">정해진 교시에 입실하지 않으면 학부모님께 연락드려요.</p>
+</div>
+<div style="border-left: 0; padding: 16px 18px; background: #F7F6F2; border-radius: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 700; color: #8A5A00">성인 · 재수 · 반수</p>
+<p style="margin: 4px 0 0; font-size: 16px; font-weight: 600; color: #14213D">“혼자 하다 보면 자꾸 느슨해져요. 스스로를 통제하고 싶어요”</p>
+<p style="margin: 6px 0 0; font-size: 14px; color: #5A6378">전 교시를 활용해 나만의 공부 루틴을 만들어요.</p>
 </div>
 </div>
 </div>
@@ -263,27 +313,29 @@ FIRST CLASS 독서실
 <script>
 (function(){
   var sec=document.getElementById('snack'), grid=document.getElementById('snack-grid');
-  fetch('https://api.github.com/repos/u2bowon-lab/firstclass/contents/snacks')
-    .then(function(r){ return r.ok ? r.json() : []; })
-    .then(function(list){
-      var imgs=(Array.isArray(list)?list:[]).filter(function(f){ return /\.(jpe?g|png|webp)$/i.test(f.name); }).map(function(f){
-        var m=f.name.match(/^(?:(\d{4})-(\d{2})-(\d{2})[_-]?)?(.*)\.[a-z]+$/i)||[];
-        var menu=(m[4]||'').replace(/_/g,' · ').trim(); if(/^\d*$/.test(menu)) menu='';
-        var date=m[1]?(parseInt(m[2],10)+'월 '+parseInt(m[3],10)+'일'):'';
-        return {name:f.name, key:m[1]?m[1]+m[2]+m[3]:'', label:[date,menu].filter(Boolean).join(' · ')};
-      }).sort(function(a,b){ return a.key===b.key ? a.name.localeCompare(b.name,'ko') : (b.key>a.key?1:-1); }).slice(0,8);
-      if(!imgs.length){ sec.style.display='none'; return; }
-      imgs.forEach(function(f){
-        var label=f.label;
-        var fig=document.createElement('figure'); fig.style.margin='0';
-        var img=document.createElement('img'); img.src='snacks/'+encodeURIComponent(f.name); img.alt=label||'특별 간식'; img.loading='lazy';
-        img.style.cssText='width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block;background:#E4E2DA';
-        fig.appendChild(img);
-        if(label){ var cap=document.createElement('figcaption'); cap.textContent=label; cap.style.cssText='margin-top:6px;font-size:13px;color:#5A6378'; fig.appendChild(cap); }
-        grid.appendChild(fig);
-      });
-    })
-    .catch(function(){ sec.style.display='none'; });
+  var FALLBACK=["꽈배기_도넛.jpg", "닭강정.jpg", "딸기_블루베리.jpg", "또띠아롤.jpg", "방울토마토.jpg", "찹쌀떡.jpg", "핫도그.jpg", "햄에그샌드위치.jpg"];
+  function names(list){ return (Array.isArray(list)?list:[]).map(function(f){ return typeof f==='string'?f:(f&&(f.name||f.file))||''; }).filter(function(n){ return /\.(jpe?g|png|webp)$/i.test(n); }); }
+  function fromApi(){ return fetch('https://api.github.com/repos/u2bowon-lab/firstclass/contents/snacks').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(l){ var n=names(l); if(!n.length) throw 0; return n; }); }
+  function fromList(){ return fetch('snacks/list.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(l){ var n=names(l); if(!n.length) throw 0; return n; }); }
+  function render(files){
+    var imgs=files.map(function(name){
+      var m=name.match(/^(?:(\d{4})-(\d{2})-(\d{2})[_-]?)?(.*)\.[a-z]+$/i)||[];
+      var menu=(m[4]||'').replace(/_/g,' · ').trim(); if(/^\d*$/.test(menu)) menu='';
+      var date=m[1]?(parseInt(m[2],10)+'월 '+parseInt(m[3],10)+'일'):'';
+      return {name:name, key:m[1]?m[1]+m[2]+m[3]:'', label:[date,menu].filter(Boolean).join(' · ')};
+    }).sort(function(a,b){ return a.key===b.key ? a.name.localeCompare(b.name,'ko') : (b.key>a.key?1:-1); }).slice(0,8);
+    if(!imgs.length){ sec.style.display='none'; return; }
+    imgs.forEach(function(f){
+      var fig=document.createElement('figure'); fig.style.margin='0';
+      var img=document.createElement('img'); img.src='snacks/'+encodeURIComponent(f.name); img.alt=f.label||'특별 간식'; img.loading='lazy';
+      img.style.cssText='width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block;background:#E4E2DA';
+      img.onerror=function(){ fig.remove(); if(!grid.children.length) sec.style.display='none'; };
+      fig.appendChild(img);
+      if(f.label){ var cap=document.createElement('figcaption'); cap.textContent=f.label; cap.style.cssText='margin-top:6px;font-size:13px;color:#5A6378'; fig.appendChild(cap); }
+      grid.appendChild(fig);
+    });
+  }
+  fromApi().catch(fromList).catch(function(){ return FALLBACK; }).then(render);
 })();
 </script>
 </div>
@@ -304,7 +356,7 @@ FIRST CLASS 독서실
 <div style="border: 1px solid #DEDBD0; border-radius: 14px; padding: 24px">
 <p style="margin: 0; font-size: 14px; color: #5A6378">교시당 학습 시간</p>
 <p style="margin: 4px 0 0; font-size: 24px; font-weight: 900">60 ~ 100분</p>
-<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">수능 · 자격증 · 공무원 시험 시간과 비슷하게 맞춰 학습 패턴과 습관을 잡습니다.</p>
+<p style="margin: 6px 0 0; font-size: 15px; color: #3A4458">실제 수능 · 자격증 · 공무원 시험과 비슷한 교시 운영으로 시험 리듬에 맞는 학습 패턴과 습관을 잡습니다.</p>
 </div>
 </div>
 <div style="margin-top: 20px; background: #FFFFFF; border-radius: 16px; overflow-x: auto">
@@ -327,19 +379,34 @@ FIRST CLASS 독서실
 </table>
 </div>
 
+<h3 style="margin: 56px 0 0; font-size: 24px; font-weight: 900">이렇게 이용해요</h3>
+<p style="margin: 8px 0 0; font-size: 15px; color: #5A6378">외부의 강요가 아니라, 스스로 공부 시간을 계획하고 지켜 가는 힘을 기릅니다.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px">
+<div style="border-radius: 14px; padding: 24px; background: #FFFFFF; border: 1px solid #DEDBD0">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #8A5A00">고등학생</p>
+<p style="margin: 6px 0 0; font-size: 20px; font-weight: 900">평일 저녁 · 야간 교시 + 주말 집중</p>
+<p style="margin: 8px 0 0; font-size: 15px; color: #3A4458">학교 수업이 끝난 뒤 저녁 · 야간 교시를 고르고, 주말에는 원하는 교시를 몰아서 공부해 학기 중에도 충분한 학습 시간을 확보합니다.</p>
+</div>
+<div style="border-radius: 14px; padding: 24px; background: #14213D; color: #F7F6F2">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #E0A526">성인 수험생 · 재수 · 반수</p>
+<p style="margin: 6px 0 0; font-size: 20px; font-weight: 900">전 교시 활용 가능</p>
+<p style="margin: 8px 0 0; font-size: 15px; color: #C9CEDB">1교시부터 9교시까지 모든 교시를 활용할 수 있어, 시험 일정에 맞춘 나만의 하루 루틴을 설계할 수 있습니다.</p>
+</div>
+</div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; margin-top: 56px">
 <div>
 <h3 style="margin: 0; font-size: 24px; font-weight: 900">이용 규정</h3>
 <div style="margin-top: 16px; background: #FFFFFF; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; font-size: 16px">
 <div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>입실 시 핸드폰 필수 반납</span></div>
+<div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>교시 중 무단 입 · 출입 금지 <span style="color: #5A6378; font-size: 14px">(공부 흐름이 끊기지 않도록)</span></span></div>
 <div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>PAD · 노트북은 인강 외 사용 금지</span></div>
 <div style="display: flex; gap: 10px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0A526" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 2px"><path d="M5 12l4 4 10-10"></path></svg><span>교시 사이 공백 시간은 자유롭게 휴식 또는 준비 시간으로 활용</span></div>
 </div>
 <h3 style="margin: 32px 0 0; font-size: 24px; font-weight: 900">모집 안내</h3>
 <div style="margin-top: 16px; background: #FFFFFF; border-radius: 16px; padding: 28px; font-size: 16px">
 <p style="margin: 0"><strong>수시 모집</strong> · 신청 후 매주 <strong>월요일</strong>부터 시작합니다.</p>
-<p style="margin: 14px 0 0; background: #FFF4D6; border: 2px solid #E0A526; border-radius: 10px; padding: 12px 16px; font-size: 16px; font-weight: 700; color: #14213D">시작 직전 토 · 일, 자리 배정 후 적응 훈련 진행</p>
+<p style="margin: 14px 0 0; background: #FFF4D6; border: 2px solid #E0A526; border-radius: 10px; padding: 12px 16px; font-size: 16px; font-weight: 700; color: #14213D"><span style="display: inline-block; background: #14213D; color: #E0A526; border-radius: 6px; padding: 2px 8px; margin-right: 8px; font-size: 14px; font-weight: 900">OT</span>시작 직전 토 · 일, 자리 배정 후 적응 훈련 진행</p>
 </div>
 </div>
 <div>
@@ -386,7 +453,7 @@ FIRST CLASS 독서실
 <div style="background: #14213D; color: #F7F6F2; border-radius: 20px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <div style="flex: 1 1 420px; min-width: 0">
 <p style="margin: 0; align-self: flex-start; display: inline-block; background: #E0A526; color: #14213D; font-size: 14px; font-weight: 700; padding: 4px 14px; border-radius: 999px">12월 ~ 2월 한정 운영</p>
-<h2 style="margin: 16px 0 0; font-size: 36px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3">윈터스쿨<br>겨울방학 석 달, 공부 리듬을 잡습니다</h2>
+<h2 style="margin: 16px 0 0; font-size: 36px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.3">윈터스쿨<br>겨울방학, 공부 리듬을 잡습니다</h2>
 <p style="margin: 16px 0 0; font-size: 17px; color: #C9CEDB">윈터스쿨은 스파르타100을 겨울방학에 맞춰 운영하는 프로그램으로, 12월부터 2월까지만 운영합니다. 학생 스파르타100 방학 요금이 적용됩니다. 할인쿠폰은 적용되지 않습니다.</p>
 </div>
 <div style="flex: 1 1 380px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px">
@@ -439,7 +506,7 @@ FIRST CLASS 독서실
 </div>
 </div>
 <div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
-<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원 · 고정석</p>
+<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원(자유이용) · 고정석</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">4주 학생할인 · 8·12주 학생할인 및 쿠폰 적용</p>
 <div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">169,000원</span>
@@ -475,7 +542,7 @@ FIRST CLASS 독서실
 </div>
 </div>
 <div style="background: #FFFFFF; border-radius: 16px; padding: 28px 28px">
-<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원 · 고정석</p>
+<p style="margin: 0; font-size: 19px; font-weight: 700">일반회원(자유이용) · 고정석</p>
 <p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">성인할인 및 쿠폰 적용</p>
 <div style="margin-top: 12px; display: grid; grid-template-columns: 1fr auto; column-gap: 24px; font-size: 16px">
 <span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2;">4주</span><span style="padding: 12px 0; border-bottom: 1px solid #ECEAE2; text-align: right; font-weight: 700">179,000원</span>
@@ -510,13 +577,6 @@ FIRST CLASS 독서실
 <a href="tel:0269512277" style="background: #E0A526; color: #14213D; text-decoration: none; font-weight: 700; padding: 16px 24px; border-radius: 8px; text-align: center">전화 상담 02-6951-2277</a>
 <a href="https://pf.kakao.com/_JxcxebC" target="_blank" rel="noopener" style="background: #FEE500; color: #191919; text-decoration: none; font-weight: 700; padding: 16px 24px; border-radius: 8px; text-align: center">카카오톡 문의</a>
 <a href="https://m.place.naver.com/place/1962371360/home" target="_blank" rel="noopener" style="border: 1px solid #5A6788; color: #F7F6F2; text-decoration: none; font-weight: 500; padding: 16px 24px; border-radius: 8px; text-align: center">네이버 지도에서 보기</a>
-</div>
-</div>
-<div style="margin-top: 24px; background: #FFFFFF; border-radius: 20px; overflow: hidden">
-<a href="https://m.place.naver.com/place/1962371360/home" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;gap:10px;width:100%;aspect-ratio:16/7;min-height:160px;background:#E8F7EE;color:#03873D;font-weight:700;font-size:17px;text-decoration:none">네이버 지도에서 위치 보기 →</a>
-<div style="padding: 20px 28px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between">
-<div><p style="margin: 0; font-size: 17px; font-weight: 700">서울 강서구 우장산로 24, 우진빌딩 4층 · 5층</p><p style="margin: 4px 0 0; font-size: 14px; color: #5A6378">발산역 6번 출구 도보 7분 · 마을버스 05번 강서노인회관 정류장 바로 옆</p></div>
-<a href="https://m.place.naver.com/place/1962371360/home" target="_blank" rel="noopener" style="background: #03C75A; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">네이버 지도 길찾기</a>
 </div>
 </div>
 <p style="margin: 40px 0 0; font-size: 13px; color: #5A6378; text-align: center">© FIRST CLASS 독서실 · 사업자 정보 [입력]</p>
